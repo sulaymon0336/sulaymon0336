@@ -1,0 +1,5 @@
+print("my name is sulaymon")
+print("my sure-name is Abdullayev")
+print("I like coding even I am not good at it ")
+print("i want to study cybersecurity ")
+print("i have so many friends ")
